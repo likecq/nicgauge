@@ -1,0 +1,38 @@
+{
+  "summary": "内置测速地址，随当前默认上网网卡测速。一键测试只跑 enabled=true 的条目。",
+  "download_seconds": 10,
+  "upload_seconds": 10,
+  "download": [
+    {"name": "移动云盘", "host": "yun.mcloud.139.com", "last_mbps": 221.81, "enabled": true, "url": "https://yun.mcloud.139.com/hongseyunpan/2.43G.zip"},
+    {"name": "腾讯云", "host": "dlied4.myapp.com", "last_mbps": 164.86, "enabled": true, "url": "https://dlied4.myapp.com/myapp/1104466820/cos.release-40109/10040714_com.tencent.tmgp.sgame_a2480356_8.2.1.9_F0BvnI.apk"},
+    {"name": "百度网盘A", "host": "fc2-gdown.baidu.com", "last_mbps": 132.55, "enabled": true, "url": "https://fc2-gdown.baidu.com/8Jx58_1gyUWI0AZ27VsE36lpWgIa_okJ5ZY9SC7fTCUD_QyN_y4D2Fr0aSYdIhHuilAqmjq3B6H85ph6O9Nw05_or1W3US8NMLG4Yivo9BQ=?dynamic=1&md5hash=69c393a0d81c47f6d3fa6dd8eadf65bf&rl=1&timestamp=1780905818"},
+    {"name": "百度网盘B", "host": "ot2-gdown.baidu.com", "last_mbps": 131.55, "enabled": true, "url": "https://ot2-gdown.baidu.com/appcenter/pkg/upload/8fef14924e8b969bf65011c55b7f0f94?md5hash=0d58cb32326e31818a07ce37fd84ae78&timestamp=1780905849"},
+    {"name": "百度网盘C", "host": "fc2-gdown.baidu.com", "last_mbps": 126.06, "enabled": true, "url": "https://fc2-gdown.baidu.com/appcenter/pkg/upload/62f6265b29524cf90a0a0a72211af70e?md5hash=e53b2df08175d05896a9cd83342fbd73&timestamp=1780905831"},
+    {"name": "网易云音乐", "host": "d8.music.126.net", "last_mbps": 81.87, "enabled": true, "url": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.36.205322_32.exe"},
+    {"name": "百度网盘安装包", "host": "issuecdn.baidupcs.com", "last_mbps": 67.84, "enabled": true, "url": "https://issuecdn.baidupcs.com/issue/netdisk/apk/BaiduNetdiskSetup_wap_share.apk"},
+    {"name": "微信安卓", "host": "dldir1v6.qq.com", "last_mbps": 57.91, "enabled": true, "url": "https://dldir1v6.qq.com/weixin/android/weixin8072android3100_0x28004835_arm64.apk"},
+    {"name": "Steam", "host": "media.steampowered.com", "last_mbps": 53.58, "enabled": true, "url": "https://media.steampowered.com/apps/steam-android/steam-3.10.9.apk"},
+    {"name": "原神", "host": "ys-api.mihoyo.com", "last_mbps": 26.79, "enabled": true, "url": "https://ys-api.mihoyo.com/event/download_porter/link/ys_cn/official/android_backup320"},
+    {"name": "微信电脑版", "host": "dldir1v6.qq.com", "last_mbps": 25.25, "enabled": true, "url": "https://dldir1v6.qq.com/weixin/Windows/WeChatSetup_x86.exe"},
+    {"name": "图吧工具箱", "host": "apac.tualatin.club", "last_mbps": 20.14, "enabled": true, "url": "https://apac.tualatin.club/%E5%9B%BE%E5%90%A7%E5%B7%A5%E5%85%B7%E7%AE%B1202601.1%E5%AE%89%E8%A3%85%E5%8C%85.exe"}
+  ],
+  "upload": [
+    {"name": "网易云音乐", "host": "d8.music.126.net", "last_mbps": 58.15, "enabled": true, "url": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.36.205322_32.exe"},
+    {"name": "华为云", "host": "consumer.huawei.com", "last_mbps": 55.31, "enabled": true, "url": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/mobileservices/appgallery/%E3%80%90%E5%BA%94%E7%94%A8%E5%B8%82%E5%9C%BA%E3%80%912025%E5%B9%B4%E5%BA%A6%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81%E6%B2%BB%E7%90%86%E6%8A%A5%E5%91%8A.pdf"},
+    {"name": "移动云盘", "host": "yun.mcloud.139.com", "last_mbps": 40.98, "enabled": true, "url": "https://yun.mcloud.139.com/hongseyunpan/2.43G.zip"},
+    {"name": "抖音CDN", "host": "lf9-apk.ugapk.cn", "last_mbps": 26.79, "enabled": true, "url": "https://lf9-apk.ugapk.cn/package/apk/aweme/5072_390501/aweme_douyin-huidu-gw-aweme-3960_v5072_390501_5308_1783567736.apk?v=1783567737"},
+    {"name": "联通云盘", "host": "pan.wo.cn", "last_mbps": 25.82, "enabled": true, "url": "https://pan.wo.cn/"},
+    {"name": "腾讯云", "host": "dlied4.myapp.com", "last_mbps": 19.43, "enabled": true, "url": "https://dlied4.myapp.com/myapp/1104466820/cos.release-40109/10040714_com.tencent.tmgp.sgame_a2480356_8.2.1.9_F0BvnI.apk"}
+  ],
+  "excluded": [
+    {"name": "华为云PDF", "direction": "download", "reason": "文件约 27MB，几秒下完，不能代表持续下行"},
+    {"name": "vivo 视频", "direction": "download", "reason": "文件约 4MB，马上下完"},
+    {"name": "阿里图片", "direction": "download", "reason": "文件约 1.4MB"},
+    {"name": "Wegame 图片", "direction": "download", "reason": "文件约 0.8MB"},
+    {"name": "文叔叔", "direction": "upload", "reason": "TLS 握手被对端断开"},
+    {"name": "原神接口", "direction": "upload", "reason": "上传时 TLS 被断开，下载仍然可用"},
+    {"name": "小米云", "direction": "both", "reason": "证书校验失败"},
+    {"name": "天翼云盘 / 奶牛快传 / file.io / 移动云盘网页", "direction": "upload", "reason": "能连上但只能维持约 2–7 Mbps，不参与一键并发"},
+    {"name": "腾讯签名 CDN / 联想商店 / 抖音安装包下载 / 两张失效图片", "direction": "download", "reason": "超时、403 或 404"}
+  ]
+}
