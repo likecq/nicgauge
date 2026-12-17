@@ -4,6 +4,8 @@ Windows 上下行测速。程序自动选择当前正在上网的网卡，用这
 
 界面上的大数字是网卡速度。程序自己读到的 HTTP 字节只作对照，两者的差距主要是 TCP/IP 头部。
 
+![效果图](效果图.png)
+
 ## 下载
 
 在 [Releases](https://github.com/likecq/nicgauge/releases) 下载 `nicgauge.exe`，双击即可运行。只支持 64 位 Windows。
